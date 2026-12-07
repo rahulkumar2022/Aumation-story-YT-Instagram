@@ -1,12 +1,13 @@
 name: Automated Video Poster
 
 on:
-  schedule:
-    # Runs twice daily at 11:00 AM and 4:00 PM UTC
-    - cron: '0 11,16 * * *'
-  push:
-    paths:
-      - 'output/publishing_queue.json'
+  # Auto-run triggers disabled (manual trigger only via workflow_dispatch)
+  # schedule:
+  #   # Runs twice daily at 11:00 AM and 4:00 PM UTC
+  #   - cron: '0 11,16 * * *'
+  # push:
+  #   paths:
+  #     - 'output/publishing_queue.json'
   workflow_dispatch:
 
 permissions:

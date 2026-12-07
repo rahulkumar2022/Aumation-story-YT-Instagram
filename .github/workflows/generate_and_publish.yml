@@ -1,11 +1,12 @@
 name: Automated Video Generator & Publisher
 
 on:
-  schedule:
-    # 1. Daily Short: Every day at 10:00 AM UTC
-    - cron: '0 10 * * *'
-    # 2. Long-Form Episode: Every 4 days at 2:00 PM UTC
-    - cron: '0 14 */4 * *'
+  # Auto-run schedules disabled (manual trigger only via workflow_dispatch)
+  # schedule:
+  #   # 1. Daily Short: Every day at 10:00 AM UTC
+  #   - cron: '0 10 * * *'
+  #   # 2. Long-Form Episode: Every 4 days at 2:00 PM UTC
+  #   - cron: '0 14 */4 * *'
   workflow_dispatch:
     inputs:
       mode:
